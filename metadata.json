@@ -1,0 +1,8 @@
+{
+  "name": "RIGHT2KNOW",
+  "description": "Multi-country RTI, FOI, and FOIA drafting assistant with live Google Search grounding and source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1 @@
+export default{darkMode:'class',content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{navy:{950:'#06152b',900:'#0a2342'}}}},plugins:[]};
